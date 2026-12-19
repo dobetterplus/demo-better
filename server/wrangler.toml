@@ -1,0 +1,29 @@
+# Settings for the Demo Better sharing server (a Cloudflare Pages project).
+# Fill in the two "REPLACE" values, then follow server/README.md.
+
+name = "demo-better-share"
+compatibility_date = "2025-01-01"
+pages_build_output_dir = "public"
+
+# Where the app's video links are stored. Make it with: npx wrangler kv namespace create DEMOS
+[[kv_namespaces]]
+binding = "DEMOS"
+id = "REPLACE-WITH-YOUR-KV-NAMESPACE-ID"
+
+# Where the videos live. Make it with: npx wrangler r2 bucket create demo-better-videos
+[[r2_buckets]]
+binding = "DEMO_R2"
+bucket_name = "demo-better-videos"
+
+[vars]
+# Required: the public address of the video bucket (no slash at the end).
+MEDIA_URL = "https://REPLACE-WITH-YOUR-MEDIA-ADDRESS"
+# Optional, all of these can be left out:
+# SITE_URL = "https://demos.example.com"   # defaults to the address the page was opened at
+# OWNER_NAME = "Alex"                       # page title becomes "A video for Sam from Alex"
+# BRAND_NAME = "Example Co"                 # small text at the top of the page
+# CTA_URL = "https://example.com/book"      # adds a button under the video
+# CTA_TEXT = "Book a call"
+# ALERT_TO = "you@example.com"              # "someone is watching" emails, also needs the next two
+# ALERT_FROM = "Demo Better <demo@example.com>"
+# The secrets DEMO_KEY and RESEND_API_KEY are not set here; see README.md.
