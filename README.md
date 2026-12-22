@@ -1,6 +1,23 @@
+<img src="docs/banner.png" width="100%" alt="Demo Better">
+
 # Demo Better
 
 A screen recorder for Mac that puts your face in a small bubble on the screen while you talk. Record a walkthrough, send the video, and get on with your day. It's free and open source, and recording works without an account or an internet connection.
+
+<img src="docs/demo.webp" width="100%" alt="A walkthrough being recorded with a face bubble in the corner, ending with a link to share.">
+
+## A closer look
+
+The website, names and links in these pictures are made up.
+
+<table>
+<tr>
+<td width="50%" valign="top"><strong>Pick what to record</strong><br><br><img src="docs/record.png" width="100%" alt="The Record tab with pictures of each screen and window"><br><br>The whole screen, one window, or an area you draw.</td>
+<td width="50%" valign="top"><strong>Find your videos</strong><br><br><img src="docs/recordings.png" width="100%" alt="The Recordings tab with two videos"><br><br>Open a recording, or see whether someone watched it.</td>
+</tr>
+</table>
+
+<p align="center"><img src="docs/link.png" width="60%" alt="A small panel that says Link ready"><br>With your own sharing server, each video can get a link. This part is optional.</p>
 
 ## What it does
 
